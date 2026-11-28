@@ -43,9 +43,9 @@ omarchy theme install https://github.com/Devis99/omarchy-dont-blink-theme
 
 ## What's Included
 
-- Core Omarchy palette in `colors.toml` (generates Omarchy shell, terminal, and app themes automatically).
+- Core Omarchy palette in `colors.toml` plus a hand-tuned `shell.toml` for the bar, launcher, menu, notifications, popups, and lock screen.
 - Hand-tuned themes for Discord (`vencord.theme.css`), GTK (`gtk.css`), Zen (`zen.css`), Zed (`zed.json`), `btop`, `cava`, and `cliamp` with electric cherry and pale cyan accents.
-- Base24 palette definition in `dont-blink-base24.yaml`.
+- Base24 palette definition in `dont-blink-base24.yaml` and palette notes in `DESIGN.md`.
 - Six 4K CRT/dither wallpapers in `backgrounds/`, each paired with a chained tape-glitch intro in `backgrounds/intros/`.
 - One optional seamless 1440p live wallpaper in `extras/breaking-out.mp4`.
 
