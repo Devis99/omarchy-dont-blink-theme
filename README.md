@@ -6,21 +6,28 @@ Every wallpaper is a frame from the same security camera — each time you cycle
 
 ## Preview
 
-<!-- Drop your desktop screenshot at preview.png and uncomment the line below:
-![Don't Blink Omarchy theme](preview.png)
+<!-- Drop your desktop screenshot at preview.png and uncomment the lines below:
+<p align="center">
+  <img src="preview.png" alt="Don't Blink Omarchy theme">
+</p>
 -->
 
 ### Chained Wallpaper Intros
 
 Every background switch plays a tape-glitch transition as the angel moves closer — until the empty hallway.
 
-![Don't Blink chained wallpaper intros](preview-intros.gif)
+<p align="center">
+  <img src="preview-intros.gif" alt="Don't Blink chained wallpaper intros">
+</p>
 
 ### Optional Live Wallpaper (`extras/breaking-out.mp4`)
 
-An optional seamless CRT/VHS live wallpaper made with Chromoth lives in `extras/` so it doesn't break the 6-wall intro cycle:
+An optional seamless CRT/VHS live wallpaper lives in `extras/` so it doesn't break the 6-wall intro cycle:
 
-![Breaking Out live wallpaper preview](preview-live.gif)
+<p align="center">
+  <img src="preview-live.gif" alt="Breaking Out live wallpaper preview"><br>
+  <sub>Made with <a href="https://github.com/OldJobobo/chromoth">Chromoth</a></sub>
+</p>
 
 To use it directly:
 
