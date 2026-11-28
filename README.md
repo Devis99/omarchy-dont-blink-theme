@@ -6,11 +6,9 @@ Every wallpaper is a frame from the same security camera — each time you cycle
 
 ## Preview
 
-<!-- Drop your desktop screenshot at preview.png and uncomment the lines below:
 <p align="center">
   <img src="preview.png" alt="Don't Blink Omarchy theme">
 </p>
--->
 
 ### Chained Wallpaper Intros
 
