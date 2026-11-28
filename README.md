@@ -10,7 +10,13 @@ Every wallpaper is a frame from the same security camera — each time you cycle
   <img src="preview.png" alt="Don't Blink Omarchy theme">
 </p>
 
-### Chained Wallpaper Intros
+## Install
+
+```bash
+omarchy theme install https://github.com/Devis99/omarchy-dont-blink-theme
+```
+
+## Chained Wallpaper Intros
 
 Every background switch plays a tape-glitch transition as the angel moves closer — until the empty hallway.
 
@@ -18,7 +24,7 @@ Every background switch plays a tape-glitch transition as the angel moves closer
   <img src="preview-intros.gif" alt="Don't Blink chained wallpaper intros">
 </p>
 
-### Optional Live Wallpaper (`extras/breaking-out.mp4`)
+## Optional Live Wallpaper (`extras/breaking-out.mp4`)
 
 An optional seamless CRT/VHS live wallpaper lives in `extras/` so it doesn't break the 6-wall intro cycle:
 
@@ -31,12 +37,6 @@ To use it directly:
 
 ```bash
 omarchy-theme-bg-set ~/.config/omarchy/themes/dont-blink/extras/breaking-out.mp4
-```
-
-## Install
-
-```bash
-omarchy theme install https://github.com/Devis99/omarchy-dont-blink-theme
 ```
 
 ## What's Included
