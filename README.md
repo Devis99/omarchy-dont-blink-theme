@@ -43,8 +43,8 @@ omarchy theme install https://github.com/Devis99/omarchy-dont-blink-theme
 
 ## What's Included
 
-- Core Omarchy palette in `colors.toml` (generates all Omarchy shell, terminal, and app themes automatically).
-- Custom Discord (Vencord / Midnight) theme in `vencord.theme.css` with electric cherry and pale cyan accents.
+- Core Omarchy palette in `colors.toml` (generates Omarchy shell, terminal, and app themes automatically).
+- Hand-tuned themes for Discord (`vencord.theme.css`), `btop`, `cava`, and `cliamp` with electric cherry and pale cyan accents.
 - Six 4K CRT/dither wallpapers in `backgrounds/`, each paired with a chained tape-glitch intro in `backgrounds/intros/`.
 - One optional seamless 1440p live wallpaper in `extras/breaking-out.mp4`.
 

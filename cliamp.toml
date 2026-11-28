@@ -1,0 +1,9 @@
+# cliamp theme - Don't Blink
+# Installed by THPM to ~/.config/cliamp/themes/omarchy.toml
+# thpm:cliamp-use-native
+accent = "#ff3d70"     # electric cherry: primary interactive
+bright_fg = "#f3e3ea"  # bright stone-pink: primary text and time
+fg = "#916f81"         # muted plum: dim text
+green = "#bb5c84"      # deep rose: playing indicator, spectrum lows
+yellow = "#ff3d70"     # electric cherry: spectrum mids
+red = "#b4eaed"        # electric pale cyan: spectrum peaks
