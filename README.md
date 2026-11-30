@@ -1,4 +1,4 @@
-# Don't Blink Omarchy Theme
+# Wester Drumlins Omarchy Theme
 
 An Omarchy theme inspired by Doctor Who's *"Blink"*. Cherry-red security tape on a black-plum ground, pale stone-pink text, rose terminal colours, and the walls' own electric pale cyan highlights.
 
@@ -7,13 +7,13 @@ Every wallpaper is a frame from the same security camera — each time you cycle
 ## Preview
 
 <p align="center">
-  <img src="preview.png" alt="Don't Blink Omarchy theme">
+  <img src="preview.png" alt="Wester Drumlins Omarchy theme">
 </p>
 
 ## Install
 
 ```bash
-omarchy theme install https://github.com/Devis99/omarchy-dont-blink-theme
+omarchy theme install https://github.com/Devis99/omarchy-wester-drumlins-theme
 ```
 
 ## Chained Wallpaper Intros
@@ -21,7 +21,7 @@ omarchy theme install https://github.com/Devis99/omarchy-dont-blink-theme
 Every background switch plays a tape-glitch transition as the angel moves closer — until the empty hallway.
 
 <p align="center">
-  <img src="preview-intros.gif" alt="Don't Blink chained wallpaper intros">
+  <img src="preview-intros.gif" alt="Wester Drumlins chained wallpaper intros">
 </p>
 
 ## Optional Live Wallpaper (`extras/breaking-out.mp4`)
@@ -36,14 +36,14 @@ An optional seamless CRT/VHS live wallpaper lives in `extras/` so it doesn't bre
 To use it directly:
 
 ```bash
-omarchy-theme-bg-set ~/.config/omarchy/themes/dont-blink/extras/breaking-out.mp4
+omarchy-theme-bg-set ~/.config/omarchy/themes/wester-drumlins/extras/breaking-out.mp4
 ```
 
 ## What's Included
 
 - Core Omarchy palette in `colors.toml` plus a hand-tuned `shell.toml` for the bar, launcher, menu, notifications, popups, and lock screen.
 - Hand-tuned themes for Discord (`vencord.theme.css`), GTK (`gtk.css`), Zen (`zen.css`), Zed (`zed.json`), `btop`, `cava`, and `cliamp` with electric cherry and pale cyan accents.
-- Base24 palette definition in `dont-blink-base24.yaml` and palette notes in `DESIGN.md`.
+- Base24 palette definition in `wester-drumlins-base24.yaml` and palette notes in `DESIGN.md`.
 - Six 4K CRT/dither wallpapers in `backgrounds/`, each paired with a chained tape-glitch intro in `backgrounds/intros/`.
 - One optional seamless 1440p live wallpaper in `extras/breaking-out.mp4`.
 

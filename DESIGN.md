@@ -1,8 +1,8 @@
-# Don't Blink — Design Language
+# Wester Drumlins — Design Language
 
 ## Core idea
 
-Don't Blink is a dark Omarchy theme inspired by Doctor Who's *"Blink"*. Six chained wallpapers treat the desktop like a single security camera watching a stone angel down a dark hallway; every background switch glitches the tape and brings her one step closer until the hallway is empty.
+Wester Drumlins is a dark Omarchy theme inspired by Doctor Who's *"Blink"*. Six chained wallpapers treat the desktop like a single security camera watching a stone angel down a dark hallway; every background switch glitches the tape and brings her one step closer until the hallway is empty.
 
 The chrome stays dark and quiet so the security-camera scene carries the mood: black-plum surfaces, pale stone-pink text, electric cherry focus frames, and the wallpapers' own electric pale cyan reserved for sharp highlights and live signals.
 
@@ -54,4 +54,4 @@ The chrome stays dark and quiet so the security-camera scene carries the mood: b
 | `btop.theme` | System monitor palette |
 | `cava_theme` | Audio visualizer gradient from deep oxblood through electric cherry to pale cyan |
 | `cliamp.toml` | Terminal audio player palette |
-| `dont-blink-base24.yaml` | Named 24-slot palette for Base24-compatible tools |
+| `wester-drumlins-base24.yaml` | Named 24-slot palette for Base24-compatible tools |

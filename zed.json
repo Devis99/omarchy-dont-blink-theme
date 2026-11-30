@@ -1,10 +1,10 @@
 {
   "$schema": "https://zed.dev/schema/themes/v0.1.0.json",
-  "name": "Don't Blink",
+  "name": "Wester Drumlins",
   "author": "Devis99",
   "themes": [
     {
-      "name": "Don't Blink",
+      "name": "Wester Drumlins",
       "appearance": "dark",
       "style": {
         "background": "#1c0e15",
