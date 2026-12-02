@@ -37,7 +37,7 @@ The chrome stays dark and quiet so the security-camera scene carries the mood: b
 
 ## Wallpapers and motion
 
-- `backgrounds/01-far.png` through `06-behind-you.png` are six 4K CRT/dither frames from the same hallway camera.
+- `backgrounds/01-far.webp` through `06-behind-you.webp` are six 4K CRT/dither frames from the same hallway camera.
 - `backgrounds/intros/01-far.mp4` through `06-behind-you.mp4` are chained tape-glitch transitions so switching wallpapers plays as a security-feed cut.
 - `extras/breaking-out.mp4` is an optional 1440p seamless VHS/CRT live wallpaper (built with [Chromoth](https://github.com/OldJobobo/chromoth)) kept in `extras/` so it never interrupts the 6-wall intro cycle.
 

@@ -51,14 +51,14 @@ omarchy-theme-bg-set ~/.config/omarchy/themes/wester-drumlins/extras/breaking-ou
 
 <table>
   <tr>
-    <td><img src="backgrounds/01-far.png" alt="Weeping Angel far down the dark hallway"><br><sub>01 Far</sub></td>
-    <td><img src="backgrounds/02-hall.png" alt="Weeping Angel standing under the hanging bulb"><br><sub>02 Hall</sub></td>
-    <td><img src="backgrounds/03-mid.png" alt="Weeping Angel closer in the room, covering her face"><br><sub>03 Mid</sub></td>
+    <td><img src="backgrounds/01-far.webp" alt="Weeping Angel far down the dark hallway"><br><sub>01 Far</sub></td>
+    <td><img src="backgrounds/02-hall.webp" alt="Weeping Angel standing under the hanging bulb"><br><sub>02 Hall</sub></td>
+    <td><img src="backgrounds/03-mid.webp" alt="Weeping Angel closer in the room, covering her face"><br><sub>03 Mid</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/04-near.png" alt="Weeping Angel lunging forward with outstretched hands"><br><sub>04 Near</sub></td>
-    <td><img src="backgrounds/05-face.png" alt="Weeping Angel face pressed right up against the lens"><br><sub>05 Face</sub></td>
-    <td><img src="backgrounds/06-behind-you.png" alt="Empty hallway under the single bulb"><br><sub>06 Behind You</sub></td>
+    <td><img src="backgrounds/04-near.webp" alt="Weeping Angel lunging forward with outstretched hands"><br><sub>04 Near</sub></td>
+    <td><img src="backgrounds/05-face.webp" alt="Weeping Angel face pressed right up against the lens"><br><sub>05 Face</sub></td>
+    <td><img src="backgrounds/06-behind-you.webp" alt="Empty hallway under the single bulb"><br><sub>06 Behind You</sub></td>
   </tr>
 </table>
 
